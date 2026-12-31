@@ -10,3 +10,7 @@
   - Chuy Posadas: pelo de concha de pan, hombreras de tortilla, tirantes morados, cinturón de chiles, pantalón turquesa.
   - Don Lumbago: pelo de escoba, bigote dorado, faja blanca, capa de mantel a cuadros rojos, pantalón rosa, guantes negros.
   - Tía Chonita: espíritu azul y lila que flota, lentes redondos blancos, chancla.
+
+## parodia-02.mp4 - "Yo ya cené" (31 dic 2026)
+Idea del dueño del canal. La cuenta Lucía, la hermanita, ya grande (voz Ximena). En un pueblo donde todos nacen con un poder inútil, a su hermano Mateo le brota maíz del cuerpo y alimenta a todos; cada elote le saca una cana. El rey se lo lleva y él se entrega para salvar al pueblo. Remate: "Yo ya cené". No lo rescatan: posible parte 2 (el rescate) si le va bien.
+Personajes: Mateo (camisa de manta, paliacate rojo), Lucía (vestido coral, trenzas con moño amarillo), Don Chema (calvo, bigote, brilla), la maestra y la piedra grosera, el rey, los soldados, el niño del final.
