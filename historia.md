@@ -14,3 +14,6 @@
 ## parodia-02.mp4 - "Yo ya cené" (31 dic 2026)
 Idea del dueño del canal. La cuenta Lucía, la hermanita, ya grande (voz Ximena). En un pueblo donde todos nacen con un poder inútil, a su hermano Mateo le brota maíz del cuerpo y alimenta a todos; cada elote le saca una cana. El rey se lo lleva y él se entrega para salvar al pueblo. Remate: "Yo ya cené". No lo rescatan: posible parte 2 (el rescate) si le va bien.
 Personajes: Mateo (camisa de manta, paliacate rojo), Lucía (vestido coral, trenzas con moño amarillo), Don Chema (calvo, bigote, brilla), la maestra y la piedra grosera, el rey, los soldados, el niño del final.
+
+## parodia-03.mp4 - "La Última Orden" (1 ene 2027)
+Comedia de Año Nuevo. El Efe es el primo tonto que compró el cohete; el del traje (voz Hugo Guerrero) es el otro primo y cuenta la historia. Cohete: "La Última Orden del Ultra Mega Tronador Mata Suegras, Despierta Vecinos, Ya Valió Madre 3000, Edición Familiar, Sabor Limón". Lo prenden a las 11:58 y se hace de día hasta el 2090; el Efe lo apaga "con el otro" y todo queda a -273 °C.
