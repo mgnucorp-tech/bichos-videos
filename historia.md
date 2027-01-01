@@ -17,3 +17,7 @@ Personajes: Mateo (camisa de manta, paliacate rojo), Lucía (vestido coral, tren
 
 ## parodia-03.mp4 - "La Última Orden" (1 ene 2027)
 Comedia de Año Nuevo. El Efe es el primo tonto que compró el cohete; el del traje (voz Hugo Guerrero) es el otro primo y cuenta la historia. Cohete: "La Última Orden del Ultra Mega Tronador Mata Suegras, Despierta Vecinos, Ya Valió Madre 3000, Edición Familiar, Sabor Limón". Lo prenden a las 11:58 y se hace de día hasta el 2090; el Efe lo apaga "con el otro" y todo queda a -273 °C.
+
+## parodia-04.mp4 - "Me crio quien mató a mi papá" (1 ene 2027)
+Drama, primera historia en estilo de cine y con movimientos de personas reales. En un pueblo la ley dice que quien le quita el padre a un niño tiene que criarlo, y a los 18 el niño decide si vive. El guardián enmascarado cría al niño; con los años la máscara le borra la memoria. Verdad: la noche del incendio la máscara la llevaba el papá, que era el guardián anterior y ya no reconocía a nadie; su mejor amigo se puso en medio. El muchacho siempre lo supo porque estaba despierto. En vez de matarlo, parte la máscara, y los dos enfrentan a la noche. Historia cerrada.
+Personajes: el guardián (máscara de madera, capa azul; debajo, un viejo de barba blanca con cicatriz), el niño y el muchacho (ojos verdes, pelo castaño), el papá (camisa roja).
