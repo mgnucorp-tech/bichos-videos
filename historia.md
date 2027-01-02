@@ -21,3 +21,7 @@ Comedia de Año Nuevo. El Efe es el primo tonto que compró el cohete; el del tr
 ## parodia-04.mp4 - "Me crio quien mató a mi papá" (1 ene 2027)
 Drama, primera historia en estilo de cine y con movimientos de personas reales. En un pueblo la ley dice que quien le quita el padre a un niño tiene que criarlo, y a los 18 el niño decide si vive. El guardián enmascarado cría al niño; con los años la máscara le borra la memoria. Verdad: la noche del incendio la máscara la llevaba el papá, que era el guardián anterior y ya no reconocía a nadie; su mejor amigo se puso en medio. El muchacho siempre lo supo porque estaba despierto. En vez de matarlo, parte la máscara, y los dos enfrentan a la noche. Historia cerrada.
 Personajes: el guardián (máscara de madera, capa azul; debajo, un viejo de barba blanca con cicatriz), el niño y el muchacho (ojos verdes, pelo castaño), el papá (camisa roja).
+
+## parodia-05 · CADA NOCHE FALTA UNA PUERTA 🚪 (sáb 2 ene 2027, misterio)
+Primer video con el diseño oficial nuevo (codos, rodillas, manos, pelo y ropa que se mueven). Cada noche desaparece una puerta en la calle de Alma y solo ella recuerda quién vivía ahí. La abuela Nela y su mamá se van por su propia puerta. Giro: la perdida era Alma, dormida en la nieve, y todos salieron a buscarla con linternas. Final: nadie vuelve a cerrar la puerta, pero ahora hay trece.
+Abierto: ¿quién está detrás de la puerta trece? Personajes: Alma (7piC4m7q8WrpEAnMj5xC), Nela (aYQAm4rWuigkeuRA5i92), mamá (1aJyZpkt0vxhGPBnPyrs), don Bruno el panadero.
